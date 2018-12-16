@@ -18,15 +18,24 @@ We do not put the test of compressor in our baseline because it will not be driv
 **3.	Reach Goals: **
 According to the advice from professor, the two group working on Kapsul’s PCB test (our group and Group 2) will work together and share their achievement to make a more complete PCB test system for the reach goals. After the discussion of two group, the reach goals are listed below:
 
-1.     Develop a user-friendly and more detailed test sequenRealize continuous PWM test
-b.     Solve conflict command lines
-c.      Create commands which are not realized
-d.     Add more tests into the test sequence(UI & Compressor)
-2.     Realize the mutual communication between Arduino and Kapsul board
-3.     Use WIFI function of ESP32 Dev module to save the MAC addresses
-4.     Hardware Design
-a.      Design an assembly device which can be plugged into the Kapsul board
+1.   Develop a user-friendly and more detailed test sequenRealize continuous PWM test
+
+  a.     Solve conflict command lines
+
+  b.      Create commands which are not realized
+
+  c.     Add more tests into the test sequence(UI & Compressor)
+
+2.   Realize the mutual communication between Arduino and Kapsul board
+
+3.   Use WIFI function of ESP32 Dev module to save the MAC addresses
+
+4.   Hardware Design
+
+  a.      Design an assembly device which can be plugged into the Kapsul board
+
 5.   Remove the laptop from the testing and have a UI to initiate the testing
+
 6.   Report the test results on an online database
 
 For our group, with the technique support of initializing command line by Arduino from Group 2, we build a more user friendly and more complete test sequence system by the mutual communication between Arduino and PCB board without any laptop interface. Besides the hardware test of tachometer, PWM generator and LED ring, we also add new test functions to verify the wellness of button UI interface and WIFI access point scanning.
